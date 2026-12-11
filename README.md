@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://qix.audio"><img src="https://raw.githubusercontent.com/QIX-Audio/.github/main/assets/qix-logo.png" alt="QIX — Factory of Sound" width="120" height="120"></a>
+  <a href="https://qix.audio"><img src="https://raw.githubusercontent.com/QIX-Audio/.github/main/assets/qix-logo.png" alt="QIX" width="120" height="120"></a>
 </p>
 
 <h1 align="center">QIX Sound Object</h1>
@@ -83,4 +83,4 @@ Questions and feedback on the planned direction are welcome through this reposit
 
 ## QIX Website
 
-[qix.audio](https://qix.audio) — QIX — Factory of Sound
+[QIX](https://qix.audio) — Factory of Sound
